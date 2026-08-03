@@ -10,7 +10,6 @@ Ankara'da elektrikli araç şarj istasyonu yatırımlarını; talep senaryosu, �
 - Normal gün, kış akşamı, büyük etkinlik ve toplu taşıma kesintisi senaryolarını karşılaştırır.
 - Seçilen yatırım portföyünü CSV olarak dışa aktarır.
 
-> **Veri notu:** Depodaki veriler, uygulamanın çalışma biçimini göstermek amacıyla hazırlanmış sentetik demo verileridir. Akademik analiz veya yatırım kararı için resmi ve doğrulanmış veri kaynaklarıyla değiştirilmelidir.
 
 ## Yerelde çalıştırma
 
